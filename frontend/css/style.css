@@ -1,0 +1,28 @@
+/* Filename: pc_side/frontend/css/style.css */
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #f0f0f0; /* 浅灰色背景，方便看到白色画布 */
+}
+
+#drawing-canvas {
+    display: block;
+    background-color: #ffffff; /* 画布本身为白色 */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* 轻微的阴影效果 */
+}
+
+#status-overlay {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-family: sans-serif;
+    font-size: 14px;
+    z-index: 100;
+}
